@@ -8,6 +8,9 @@ http://www.csc.com/cloud/offerings/53410/104965-csc_agility_platform_cloud_manag
 Who are CSC? - IT Services Company with around 80,000 employees in more than 50 countries.  No.4 by size in the world.  No.1 by size in Australia.
 http://www.csc.com/about_us?ref=nmntop
 
+Who is Paul Colmer? - Chief Architect for the CSC MyWorkStyle Cloud Offering
+https://www.linkedin.com/in/paulcolmer
+
 What is MyWorkStyle?
 https://www.youtube.com/watch?v=Bof4nq0Yb9I
 CSC's suite of next generation Digital Workplace offerings, that integrates with Microsoft Office 365 E3 service:
@@ -19,4 +22,4 @@ PC Devices
 Virtual Desktop
 Enterprise Mobility
 
-Who is Paul Colmer? - Chief Architect for the CSC MyWorkStyle Cloud Offering
+
