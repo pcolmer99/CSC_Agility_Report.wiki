@@ -2,18 +2,14 @@ This repo is demonstrating R code that can read in two CSC Agility XLS workbook 
 
 This is based on Damon Hatchett's Python code that creates the report out of CSC Agility.
 
-What is CSC Agility?
-A cloud agnostic deployment tool.  It provisions system blueprints into the cloud.
+What is CSC Agility? - A cloud agnostic deployment tool.  It provisions system blueprints into the cloud.
+http://www.csc.com/cloud/offerings/53410/104965-csc_agility_platform_cloud_management
 
-Who is Paul Colmer?
-Chief Architect for the CSC MyWorkStyle Offering
-
-Who are CSC?
-IT Services Company with around 80,000 employees in more than 50 countries.
-No.4 by size in the world.
-No.1 by size in Australia.
+Who are CSC? - IT Services Company with around 80,000 employees in more than 50 countries.  No.4 by size in the world.  No.1 by size in Australia.
+http://www.csc.com/about_us?ref=nmntop
 
 What is MyWorkStyle?
+https://www.youtube.com/watch?v=Bof4nq0Yb9I
 CSC's suite of next generation Digital Workplace offerings, that integrates with Microsoft Office 365 E3 service:
 
 Enterprise Email
@@ -22,3 +18,5 @@ Unified Communications
 PC Devices
 Virtual Desktop
 Enterprise Mobility
+
+Who is Paul Colmer? - Chief Architect for the CSC MyWorkStyle Cloud Offering
